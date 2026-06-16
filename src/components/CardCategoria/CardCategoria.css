@@ -1,0 +1,100 @@
+.card-categoria-custom {
+  width: 260px;
+  height: 340px;
+  text-decoration: none;
+  background-color: var(--color-bg-card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  transition: all var(--transition-normal);
+  cursor: pointer;
+  margin: 1.5rem 0;
+}
+
+.card-categoria-custom:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+  border-color: rgba(48, 102, 190, 0.2);
+  background: linear-gradient(180deg, #FFFFFF 0%, rgba(244, 246, 249, 0.8) 100%);
+}
+
+/* NAVIGATION INDICATOR */
+.card-category-indicator {
+  align-self: flex-end;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: var(--color-bg);
+  color: var(--color-text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-fast);
+}
+
+.card-category-indicator svg {
+  width: 14px;
+  height: 14px;
+  transition: transform var(--transition-fast);
+}
+
+.card-categoria-custom:hover .card-category-indicator {
+  background-color: var(--color-primary-light);
+  color: #FFFFFF;
+}
+
+.card-categoria-custom:hover .card-category-indicator svg {
+  transform: translateX(2px);
+}
+
+/* ICON WRAPPER */
+.card-category-icon-wrapper {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-primary-medium);
+  padding: 0.5rem 0;
+}
+
+.card-category-icon-wrapper svg {
+  width: 95px;
+  height: 95px;
+  object-fit: contain;
+  transition: transform var(--transition-normal);
+}
+
+.card-categoria-custom:hover .card-category-icon-wrapper svg {
+  transform: scale(1.1) rotate(2deg);
+  color: var(--color-primary-light);
+}
+
+/* INFO BLOCK */
+.card-category-info {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.card-category-info h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-text-title);
+  margin: 0;
+}
+
+.card-category-explore {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-primary-light);
+  letter-spacing: 0.2px;
+}
+
+.card-categoria-custom:hover .card-category-explore {
+  color: var(--color-primary-medium);
+}

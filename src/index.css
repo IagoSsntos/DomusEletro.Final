@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Outfit', 'Manrope', system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  /* Cores Principais (Paleta Azul Escuro, Azul Médio, Branco, Cinza Claro) */
+  --color-primary-dark: #0A192F;    /* Azul Escuro Premium */
+  --color-primary: #172A45;         /* Azul Escuro Intermediário */
+  --color-primary-medium: #1F3E64;  /* Azul Médio */
+  --color-primary-light: #3066BE;   /* Azul Médio Claro / Link Actives */
+  --color-accent: #3A86C8;          /* Azul Vibrante */
+  --color-accent-gold: #F59E0B;     /* Destaque Estrelas / Destaques */
+  
+  /* Fundos e Superfícies */
+  --color-bg: #F4F6F9;              /* Cinza Claro Suave */
+  --color-bg-card: #FFFFFF;         /* Branco Puro */
+  --color-bg-dark: #091325;
+  
+  /* Textos */
+  --color-text-title: #0F172A;      /* Slate Escuro */
+  --color-text-body: #334155;       /* Slate Médio */
+  --color-text-muted: #64748B;      /* Muted Gray */
+  --color-text-light: #FFFFFF;
+  
+  /* Feedback */
+  --color-success: #10B981;
+  --color-danger: #EF4444;
+  --color-warning: #F59E0B;
+  
+  /* Layout e UI */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 8px 20px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 16px 36px rgba(11, 37, 69, 0.1);
+  --shadow-hover: 0 20px 40px rgba(11, 37, 69, 0.15);
+  
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  --alturaRodape: 60px;
+  --corBackground: var(--color-bg);
+  --corPrincipal: var(--color-primary-light);
+  --corFontClara: var(--color-text-light);
+  --corFontEscura: var(--color-text-title);
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar Personalizada */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-text-muted);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary-medium);
+}
+
+/* Animações Globais */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn var(--transition-normal) forwards;
+}
+

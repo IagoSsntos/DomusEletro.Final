@@ -1,0 +1,216 @@
+.login-main {
+  padding-top: 80px; /* Offset para a navbar fixa */
+  min-height: calc(100vh - var(--alturaRodape));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-bg);
+}
+
+.login-container-card {
+  display: flex;
+  background-color: var(--color-bg-card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  width: 940px;
+  max-width: 90%;
+  height: 540px;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* PANEL VISUAL (ESQUERDA) */
+.login-visual-panel {
+  flex: 1;
+  position: relative;
+  background: linear-gradient(135deg, var(--color-primary-dark) 0%, var(--color-primary-medium) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem;
+  color: #FFFFFF;
+}
+
+.panel-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at center, rgba(48, 102, 190, 0.25) 0%, transparent 85%);
+  pointer-events: none;
+}
+
+.panel-content {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.panel-logo {
+  height: 80px;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 12px rgba(255, 255, 255, 0.1));
+}
+
+.panel-content h3 {
+  font-size: 1.8rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  margin: 0;
+}
+
+.panel-content p {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.5;
+  max-width: 280px;
+}
+
+.panel-footer-info {
+  margin-top: 2rem;
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* FORM PANEL (DIREITA) */
+.login-form-panel {
+  flex: 1.25;
+  padding: 4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: #FFFFFF;
+}
+
+.form-panel-header {
+  margin-bottom: 2rem;
+}
+
+.form-panel-header h2 {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--color-text-title);
+  margin-bottom: 0.4rem;
+}
+
+.form-panel-header p {
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+/* ERROR ALERT */
+.login-error-alert {
+  background-color: rgba(239, 68, 68, 0.08);
+  border: 1px solid rgba(239, 68, 68, 0.15);
+  color: var(--color-danger);
+  border-radius: var(--radius-sm);
+  padding: 0.75rem 1rem;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.login-error-alert svg {
+  flex-shrink: 0;
+}
+
+/* FORM FIELDS */
+.login-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-bottom: 1.25rem;
+}
+
+.login-form-group label {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--color-text-title);
+}
+
+.login-form-group input {
+  height: 44px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid #CBD5E1;
+  padding: 0 1rem;
+  font-size: 0.95rem;
+  outline: none;
+  background-color: #FFFFFF;
+  color: var(--color-text-title);
+  transition: all var(--transition-fast);
+}
+
+.login-form-group input:focus {
+  border-color: var(--color-primary-light);
+  box-shadow: 0 0 0 3px rgba(48, 102, 190, 0.15);
+}
+
+.login-submit-btn {
+  background: linear-gradient(135deg, var(--color-primary-medium) 0%, var(--color-primary-dark) 100%);
+  color: #FFFFFF;
+  border: none;
+  height: 46px;
+  border-radius: var(--radius-sm);
+  font-size: 0.98rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(11, 37, 69, 0.12);
+  transition: all var(--transition-fast);
+  margin-top: 1rem;
+}
+
+.login-submit-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, var(--color-primary-light) 0%, var(--color-primary-medium) 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(11, 37, 69, 0.2);
+}
+
+.login-submit-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.login-signup-prompt {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+
+.login-signup-prompt a {
+  color: var(--color-primary-light);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color var(--transition-fast);
+}
+
+.login-signup-prompt a:hover {
+  color: var(--color-primary-medium);
+  text-decoration: underline;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 840px) {
+  .login-visual-panel {
+    display: none;
+  }
+  
+  .login-container-card {
+    max-width: 460px;
+    height: auto;
+  }
+  
+  .login-form-panel {
+    padding: 3rem 2rem;
+  }
+}

@@ -1,0 +1,337 @@
+.dash {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 100px;
+  text-decoration: none;
+}
+
+.dash button {
+  background-color: var(--color-primary-light);
+  color: #FFFFFF;
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 0.75rem 2rem;
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(48, 102, 190, 0.2);
+  transition: all var(--transition-fast);
+}
+
+.dash button:hover {
+  background-color: var(--color-primary-medium);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(48, 102, 190, 0.3);
+}
+
+/* CONTAINER DO FORMULÁRIO DE CADASTRO */
+.container_cadastro {
+  background-color: var(--color-bg-card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  padding: 3rem;
+  margin: 2rem auto;
+  width: 90%;
+  max-width: 1200px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.container_cadastro h2 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--color-primary-dark);
+  margin: 0 0 1.5rem 0;
+  text-align: center;
+}
+
+.itens_cadastro {
+  width: 100%;
+  margin-bottom: 2rem;
+}
+
+.box_cadastro {
+  display: flex;
+  justify-content: space-between;
+  gap: 2.5rem;
+  width: 100%;
+}
+
+.cadastro_coluna1 {
+  flex: 1.2;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.cadastro_coluna2 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.cadastro_coluna2 label,
+.item label,
+.categoria label,
+.img label,
+.preco label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-text-title);
+  margin-bottom: 0.4rem;
+}
+
+/* FIELDS INPUTS & TEXTAREAS */
+.box_cadastro input[type="text"],
+.preco input {
+  height: 44px;
+  width: 100%;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid #CBD5E1;
+  padding: 0 1rem;
+  font-size: 0.95rem;
+  color: var(--color-text-title);
+  outline: none;
+  background-color: #FFFFFF;
+  transition: all var(--transition-fast);
+}
+
+.box_cadastro input[type="text"]:focus,
+.preco input:focus,
+.box_cadastro textarea:focus {
+  border-color: var(--color-primary-light);
+  box-shadow: 0 0 0 3px rgba(48, 102, 190, 0.15);
+}
+
+.box_cadastro textarea {
+  width: 100%;
+  height: 200px;
+  resize: none;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid #CBD5E1;
+  padding: 0.75rem 1rem;
+  font-size: 0.95rem;
+  color: var(--color-text-title);
+  outline: none;
+  transition: all var(--transition-fast);
+}
+
+.categoria_img {
+  display: flex;
+  gap: 1.25rem;
+  width: 100%;
+}
+
+.categoria {
+  flex: 2;
+}
+
+.img {
+  flex: 1.5;
+}
+
+.preco {
+  flex: 2;
+}
+
+/* FILE UPLOAD INPUT */
+.img div {
+  background-color: #FFFFFF;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid #CBD5E1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  cursor: pointer;
+  gap: 0.5rem;
+  color: var(--color-text-body);
+  transition: all var(--transition-fast);
+}
+
+.img div:hover {
+  background-color: var(--color-bg);
+  border-color: var(--color-primary-light);
+}
+
+.img svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* SUBMIT BUTTON */
+.botaoSubmit {
+  background: linear-gradient(135deg, var(--color-primary-medium) 0%, var(--color-primary-dark) 100%);
+  color: #FFFFFF;
+  border: none;
+  padding: 0.8rem 3rem;
+  border-radius: var(--radius-sm);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(11, 37, 69, 0.15);
+  transition: all var(--transition-fast);
+  margin: 0.5rem;
+}
+
+.botaoSubmit:hover {
+  background: linear-gradient(135deg, var(--color-primary-light) 0%, var(--color-primary-medium) 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(11, 37, 69, 0.25);
+}
+
+/* LISTAGEM TABELA */
+.container_lista {
+  background-color: var(--color-bg-card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  padding: 3rem;
+  margin: 3rem auto;
+  width: 90%;
+  max-width: 1200px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.container_lista h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--color-primary-dark);
+  margin-bottom: 0.5rem;
+}
+
+.container_lista hr {
+  width: 80px;
+  height: 4px;
+  background-color: var(--color-primary-light);
+  border: none;
+  border-radius: 2px;
+  margin-bottom: 2rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin-top: 1rem;
+}
+
+th {
+  background-color: var(--color-bg);
+  color: var(--color-primary-dark);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.5px;
+  padding: 1rem;
+  text-align: center;
+  border-bottom: 2px solid var(--color-primary-light);
+}
+
+td {
+  padding: 1rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  color: var(--color-text-body);
+  font-size: 0.92rem;
+  vertical-align: middle;
+  text-align: center;
+}
+
+tbody tr:hover {
+  background-color: rgba(48, 102, 190, 0.02);
+}
+
+table svg {
+  width: 20px;
+  height: 20px;
+  color: var(--color-text-muted);
+  transition: all var(--transition-fast);
+  cursor: pointer;
+}
+
+table tr td:nth-last-child(2) svg:hover {
+  color: var(--color-primary-light);
+  transform: scale(1.15);
+}
+
+table tr td:last-child svg:hover {
+  color: var(--color-danger);
+  transform: scale(1.15);
+}
+
+/* RESPONSIVE LAYOUTS */
+@media (max-width: 992px) {
+  .box_cadastro {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .cadastro_coluna1,
+  .cadastro_coluna2 {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .container_cadastro,
+  .container_lista {
+    padding: 1.5rem;
+  }
+  
+  .categoria_img {
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+  
+  /* MOBILES CARD TABLE VIEW */
+  table {
+    display: block;
+  }
+  
+  thead {
+    display: none;
+  }
+  
+  tbody {
+    display: block;
+  }
+  
+  tr {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1.5rem;
+    background-color: #FFFFFF;
+    border-radius: var(--radius-md);
+    border: 1px solid rgba(48, 102, 190, 0.15);
+    box-shadow: var(--shadow-sm);
+    padding: 1rem;
+  }
+  
+  td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: right;
+    padding: 0.5rem 0;
+    border-bottom: 1px dashed rgba(0, 0, 0, 0.05);
+  }
+  
+  td::before {
+    content: attr(data-cell);
+    font-weight: 700;
+    color: var(--color-text-title);
+    text-align: left;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+  }
+  
+  td:last-child {
+    border-bottom: none;
+  }
+}
